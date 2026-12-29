@@ -422,13 +422,13 @@
             </div>
             <div class="stat-sep"></div>
             <div class="stat-item">
-                <div class="stat-num">4.9<span style="font-size:1.2rem;">&#9733;</span></div>
+                <div class="stat-num">4.8<span style="font-size:1.2rem;">&#9733;</span></div>
                 <div class="stat-label">Avg Rating</div>
             </div>
             <div class="stat-sep"></div>
             <div class="stat-item">
                 <div class="stat-num">FREE</div>
-                <div class="stat-label">Delivery above ₹299</div>
+                <div class="stat-label">Delivery above ₹199</div>
             </div>
         </div>
     </div>
@@ -455,7 +455,7 @@
         </div>
         <div class="feature-card">
             <div class="feature-icon">&#127869;</div>
-            <div class="feature-title">200+ Restaurants</div>
+            <div class="feature-title">100+ Restaurants</div>
             <div class="feature-desc">Explore a wide variety of cuisines — from South Indian classics to Italian, Chinese, Continental &amp; more.</div>
         </div>
         <div class="feature-card">
@@ -471,7 +471,7 @@
         <div class="feature-card">
             <div class="feature-icon">&#11088;</div>
             <div class="feature-title">Rated 4.8 Stars</div>
-            <div class="feature-desc">Trusted by thousands of happy customers. Only the best-rated restaurants make it to FoodExpress.</div>
+            <div class="feature-desc">Trusted by hundreds of happy customers. Only the best-rated restaurants make it to FoodExpress.</div>
         </div>
         <div class="feature-card">
             <div class="feature-icon">&#128247;</div>
