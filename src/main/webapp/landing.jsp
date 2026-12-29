@@ -455,13 +455,13 @@
         </div>
         <div class="feature-card">
             <div class="feature-icon">&#127869;</div>
-            <div class="feature-title">100+ Restaurants</div>
+            <div class="feature-title">200+ Restaurants</div>
             <div class="feature-desc">Explore a wide variety of cuisines — from South Indian classics to Italian, Chinese, Continental &amp; more.</div>
         </div>
         <div class="feature-card">
             <div class="feature-icon">&#128181;</div>
             <div class="feature-title">Best Prices</div>
-            <div class="feature-desc">Free delivery above ₹199. No hidden charges. What you see is what you pay — always.</div>
+            <div class="feature-desc">Free delivery above ₹188. No hidden charges. What you see is what you pay — always.</div>
         </div>
         <div class="feature-card">
             <div class="feature-icon">&#128274;</div>
