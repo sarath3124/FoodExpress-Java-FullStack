@@ -388,7 +388,7 @@
     <div class="hero-inner">
         <div class="hero-tag">
             <div class="tag-dot"></div>
-            &#127869; 100+ Restaurants · 25 Min Delivery
+            &#127869; 100+ Restaurants · 35 Min Delivery
         </div>
 
         <h1 class="hero-title">
