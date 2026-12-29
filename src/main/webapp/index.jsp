@@ -421,7 +421,7 @@
     <!-- Stats -->
     <div class="stats-row">
         <div class="stat-item">
-            <div class="stat-num">100+</div>
+            <div class="stat-num">200+</div>
             <div class="stat-lbl">Restaurants</div>
         </div>
         <div class="stat-item">
