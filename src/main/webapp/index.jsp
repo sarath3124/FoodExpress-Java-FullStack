@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Login to FoodExpress — Order food online from 100+ restaurants delivered to your doorstep.">
+    <meta name="description" content="Login to FoodExpress — Order food online from 200+ restaurants delivered to your doorstep.">
     <title>FoodExpress — Login</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
