@@ -451,7 +451,7 @@
         <div class="feature-card">
             <div class="feature-icon">&#9889;</div>
             <div class="feature-title">Lightning Fast Delivery</div>
-            <div class="feature-desc">Average delivery time of just 25 minutes. Real-time order tracking so you always know where your food is.</div>
+            <div class="feature-desc">Average delivery time of just 15 minutes. Real-time order tracking so you always know where your food is.</div>
         </div>
         <div class="feature-card">
             <div class="feature-icon">&#127869;</div>
