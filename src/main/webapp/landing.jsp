@@ -403,7 +403,7 @@
 
         <div class="hero-cta">
             <a href="${pageContext.request.contextPath}/register" class="btn-hero btn-hero-primary">
-                &#9889; Start Ordering — It's Free
+                &#9889; Start Ordering
             </a>
             <a href="${pageContext.request.contextPath}/login" class="btn-hero btn-hero-secondary">
                 &#128274; Sign In
