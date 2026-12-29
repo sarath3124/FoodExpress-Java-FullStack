@@ -422,13 +422,13 @@
             </div>
             <div class="stat-sep"></div>
             <div class="stat-item">
-                <div class="stat-num">4.8<span style="font-size:1.2rem;">&#9733;</span></div>
+                <div class="stat-num">4.9<span style="font-size:1.2rem;">&#9733;</span></div>
                 <div class="stat-label">Avg Rating</div>
             </div>
             <div class="stat-sep"></div>
             <div class="stat-item">
                 <div class="stat-num">FREE</div>
-                <div class="stat-label">Delivery above ₹199</div>
+                <div class="stat-label">Delivery above ₹299</div>
             </div>
         </div>
     </div>
@@ -461,7 +461,7 @@
         <div class="feature-card">
             <div class="feature-icon">&#128181;</div>
             <div class="feature-title">Best Prices</div>
-            <div class="feature-desc">Free delivery above ₹188. No hidden charges. What you see is what you pay — always.</div>
+            <div class="feature-desc">Free delivery above ₹199. No hidden charges. What you see is what you pay — always.</div>
         </div>
         <div class="feature-card">
             <div class="feature-icon">&#128274;</div>
